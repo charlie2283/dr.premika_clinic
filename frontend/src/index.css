@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #0d9488;
+  --color-secondary: #f0fdfa;
+  --color-accent: #115e59;
+  --font-family: 'Inter';
+}
+
+body {
+  font-family: var(--font-family), sans-serif;
+  background-color: #ffffff;
+  color: #1f2937;
+  scroll-behavior: smooth;
+}

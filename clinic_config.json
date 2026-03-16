@@ -1,0 +1,206 @@
+{
+    "clinic": {
+        "name": "Premika Skin & Hair Clinic",
+        "tagline": "Aesthetics & Dermatology Care — Trusted Skin & Hair Specialists in Tirupati",
+        "short_description": "Your one-stop solution for all skin and hair concerns, led by one of Tirupati's top-rated dermatologists.",
+        "logo_url": "/assets/premika_logoo.png",
+        "hero_image_url": "/assets/hero.png",
+        "primary_color": "#0d9488",
+        "secondary_color": "#f0fdfa",
+        "accent_color": "#115e59",
+        "font": "Inter"
+    },
+    "seo": {
+        "title": "PREMIKA Skin & Hair Clinic | Best Dermatologist in Tirupati",
+        "description": "Looking for the best dermatologist in Tirupati? PREMIKA Skin & Hair Clinic offers expert skin care, hair care, acne treatment, PRP, HydraFacial & more. Book your appointment today.",
+        "keywords": "best dermatologist tirupati, skin specialist tirupati, hair clinic tirupati, acne treatment tirupati, premika skin clinic"
+    },
+    "doctor": {
+        "name": "Dr. M S Premika",
+        "title": "MBBS, DDVL",
+        "specialization": "Aesthetic Dermatologist & Trichologist",
+        "experience_years": 12,
+        "photo_url": "/assets/doc_image.jpg",
+        "bio": "Dr. M S Premika is one of Tirupati's top-rated aesthetic dermatologists with over 12 years of experience. She completed her MBBS from Rajiv Gandhi University of Health Sciences and her DDVL from Adichunchangiri Institute of Medical Sciences, Mandya. Trained in advanced aesthetics and hair transplantation at the prestigious AK Clinics, Ludhiana, Dr. Premika is renowned for her holistic, patient-first approach to dermatology and cosmetology care.",
+        "qualifications": [
+            "MBBS",
+            "DDVL (Diploma in Dermatology, Venereology & Leprosy)"
+        ],
+        "trained_at": "AK Clinics, Ludhiana (Aesthetics & Hair Transplantation)"
+    },
+    "stats": [
+        {
+            "label": "Years of Experience",
+            "value": "12+"
+        },
+        {
+            "label": "Happy Patients",
+            "value": "5000+"
+        },
+        {
+            "label": "Google Rating",
+            "value": "5.0 ⭐"
+        },
+        {
+            "label": "Treatments Offered",
+            "value": "40+"
+        }
+    ],
+    "services": [
+        {
+            "id": "acne",
+            "category": "Skin Care",
+            "name": "Acne & Pimple Treatment",
+            "icon": "acne",
+            "description": "Advanced treatments for acne, pimples, and post-acne scars using the latest dermatological techniques."
+        },
+        {
+            "id": "pigmentation",
+            "category": "Skin Care",
+            "name": "Pigmentation & Melasma",
+            "icon": "pigmentation",
+            "description": "Targeted treatments for uneven skin tone, dark spots, melasma, and hyperpigmentation."
+        },
+        {
+            "id": "hydrafacial",
+            "category": "Skin Care",
+            "name": "HydraFacial",
+            "icon": "facial",
+            "description": "Deep cleansing, hydrating facials that rejuvenate and restore your skin's natural glow."
+        },
+        {
+            "id": "vitiligo",
+            "category": "Skin Care",
+            "name": "Vitiligo Treatment",
+            "icon": "vitiligo",
+            "description": "Comprehensive care and advanced treatment options for vitiligo and related skin conditions."
+        },
+        {
+            "id": "anti-aging",
+            "category": "Skin Care",
+            "name": "Anti-Aging & Botox",
+            "icon": "antiaging",
+            "description": "Botox injections, dermaroller, and RF treatments to reduce fine lines and restore youthful skin."
+        },
+        {
+            "id": "skin-tags",
+            "category": "Skin Care",
+            "name": "Skin Tag & Mole Removal",
+            "icon": "removal",
+            "description": "Safe and effective removal of skin tags, moles, and warts using RF and electrocautery techniques."
+        },
+        {
+            "id": "prp-hair",
+            "category": "Hair Care",
+            "name": "PRP Hair Treatment",
+            "icon": "prp",
+            "description": "Platelet-Rich Plasma therapy to stimulate hair regrowth and combat hair thinning and hair loss."
+        },
+        {
+            "id": "hair-transplant",
+            "category": "Hair Care",
+            "name": "Hair Transplantation",
+            "icon": "transplant",
+            "description": "Expert hair transplantation procedures trained at AK Clinics, Ludhiana — natural results guaranteed."
+        },
+        {
+            "id": "hair-loss",
+            "category": "Hair Care",
+            "name": "Hair Loss & Regrowth",
+            "icon": "hairloss",
+            "description": "Customised hair loss treatment plans including medical therapy, PRP, and lifestyle management."
+        },
+        {
+            "id": "laser",
+            "category": "Skin Care",
+            "name": "Laser Resurfacing",
+            "icon": "laser",
+            "description": "Advanced laser treatments for skin resurfacing, scar reduction, and overall skin texture improvement."
+        }
+    ],
+    "gallery": [
+        {
+            "id": 1,
+            "category": "skin",
+            "label": "Acne Treatment Result",
+            "before_url": "/assets/gallery/acne-before.jpg",
+            "after_url": "/assets/gallery/acne-after.jpg"
+        },
+        {
+            "id": 2,
+            "category": "skin",
+            "label": "Pigmentation Treatment",
+            "before_url": "/assets/gallery/pigmentation-before.jpg",
+            "after_url": "/assets/gallery/pigmentation-after.jpg"
+        },
+        {
+            "id": 3,
+            "category": "hair",
+            "label": "PRP Hair Regrowth",
+            "before_url": "/assets/gallery/prp-before.jpg",
+            "after_url": "/assets/gallery/prp-after.jpg"
+        },
+        {
+            "id": 4,
+            "category": "hair",
+            "label": "Hair Transplant Result",
+            "before_url": "/assets/gallery/transplant-before.jpg",
+            "after_url": "/assets/gallery/transplant-after.jpg"
+        }
+    ],
+    "testimonials": [
+        {
+            "name": "Priya R.",
+            "rating": 5,
+            "text": "Dr. Premika is absolutely wonderful. My acne and pigmentation issues cleared up within a few sessions. Very professional clinic and caring staff.",
+            "source": "Google Review"
+        },
+        {
+            "name": "Karthik M.",
+            "rating": 5,
+            "text": "Went for hair loss treatment and the PRP results have been amazing. Dr. Premika explains everything clearly. Highly recommend!",
+            "source": "Google Review"
+        },
+        {
+            "name": "Sravani T.",
+            "rating": 5,
+            "text": "Best dermatologist in Tirupati without a doubt. The HydraFacial treatment gave me glowing skin. The clinic is clean and the doctor is very knowledgeable.",
+            "source": "Google Review"
+        }
+    ],
+    "contact": {
+        "phone": "08088261834",
+        "phone_display": "+91 80882 61834",
+        "whatsapp": "918088261834",
+        "email": "",
+        "address": "First Floor, Usha Residency, 22-2-159/Ur, Karakambadi Road, Near Thattibellam Coffee, Mangalam Road, Tirupati, Andhra Pradesh - 517507",
+        "landmark": "Beside Thattibellam Coffee",
+        "city": "Tirupati",
+        "state": "Andhra Pradesh",
+        "pincode": "517507",
+        "google_maps_embed_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3877.123456789!2d79.4192!3d13.6288!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sPREMIKA+Skin+%26+Hair+Clinic!5e0!3m2!1sen!2sin!4v1234567890",
+        "google_maps_link": "https://maps.google.com/?q=PREMIKA+Skin+Hair+Clinic+Karakambadi+Road+Tirupati"
+    },
+    "hours": {
+        "Monday": "10:00 AM – 8:00 PM",
+        "Tuesday": "10:00 AM – 8:00 PM",
+        "Wednesday": "10:00 AM – 8:00 PM",
+        "Thursday": "10:00 AM – 8:00 PM",
+        "Friday": "10:00 AM – 8:00 PM",
+        "Saturday": "10:00 AM – 8:00 PM",
+        "Sunday": "Closed"
+    },
+    "social": {
+        "instagram": "",
+        "facebook": "",
+        "youtube": ""
+    },
+    "consultation_fee": "₹300",
+    "areas_served": [
+        "Tirupati",
+        "Tata Nagar",
+        "Mangalam",
+        "Thimminaudupalem",
+        "Renigunta"
+    ]
+}
